@@ -1,0 +1,19 @@
+{
+  "name": "self-esteem-mcp",
+  "version": "1.0.0",
+  "description": "自尊水平测试 MCP Server — 10道温暖题目，发现你本来就很好的自己",
+  "type": "module",
+  "bin": "./dist/index.js",
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "self-esteem", "rosenberg", "warm", "affirming"],
+  "license": "MIT",
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.4" },
+  "devDependencies": { "@types/node": "^22.10.2", "tsx": "^4.0.0", "typescript": "^5.7.2" },
+  "engines": { "node": ">=18.0.0" }
+}
